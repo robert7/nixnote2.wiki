@@ -4,3 +4,4 @@ The idea of this page is to replace the old static PDF manual and provide more u
 
 * [[Release notes v2.1|release-notes-v21]]
 * [[Migration v2.0 to v2.1|migration-v20-to-v21]]
+* [[HowTo]]
