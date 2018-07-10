@@ -4,4 +4,11 @@ Basically:
 ** e.g. in file manager
 ** or from command line by executing `chmod a+x NixNote*.AppImage`
 
+### Example - using file manager
+[[images/arch-linux1.png]]
+
 ### Example - chmod
+[[images/app-image1.png]]
+
+[[images/app-image2.png]]
+
