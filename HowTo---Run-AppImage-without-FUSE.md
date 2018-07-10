@@ -1,11 +1,14 @@
-[[arch-linux1.png]]
+Here short intro how you can run AppImage if you donÄt have FUSE installed.
 
-[[arch-linux2.png]]
+See also: [How to install FUSE](https://github.com/AppImage/AppImageKit/wiki/FUSE)
 
-[[arch-linux3.png]]
+[[images/arch-linux1.png]]
 
-[[arch-linux4.png]]
+[[images/arch-linux2.png]]
 
-[[arch-linux5.png]]
+[[images/arch-linux3.png]]
 
-See also: https://github.com/AppImage/AppImageKit/wiki/FUSE
+[[images/arch-linux4.png]]
+
+[[images/arch-linux5.png]]
+
