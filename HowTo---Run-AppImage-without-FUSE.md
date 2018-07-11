@@ -1,4 +1,4 @@
-Here short intro how you can run AppImage if you donÄt have FUSE installed.
+Here short intro how you can run AppImage if you don't have FUSE installed.
 
 See also: [How to install FUSE](https://github.com/AppImage/AppImageKit/wiki/FUSE)
 
