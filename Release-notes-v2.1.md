@@ -1,0 +1,10 @@
+* For the list of all changes see [CHANGELOG](/robert7/nixnote2/blob/master/docs/CHANGELOG.md)
+* For pre-releases (alpha/beta versions) - be aware, that the **code may not yet be fully stable** and test first on "test notes" or make copy of the particular notes before editing them
+* If you currently use v2.0, be sure to read [[Migration-v2.0-to-v2.1]]
+
+### Know limitations
+* HTML cleanup/ENML conversion is refactored and may not yet be fully stable
+* Currently there is only one fixed sorting: by relevance and last update date - later more ordering options will be added
+* Relevance search is very simple and experimental (but anyway may work quite satisfactory)
+* Themeing support works, but currently is rudimentary. Icons are sub optimal in dark mode.
+* Logging and statusbar updates improved, but not yet satisfactory.
