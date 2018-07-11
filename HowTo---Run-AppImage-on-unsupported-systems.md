@@ -17,3 +17,5 @@ Example:
     ./AppRun: /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version GLIBCXX_3.4.21' not found (required by /home/ubuntu/Downloads/squashfs-root/usr/bin/../lib/libQt5WebKit.so.5)
     ./AppRun: /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version GLIBCXX_3.4.20' not found (required by /home/ubuntu/Downloads/squashfs-root/usr/bin/../lib/libQt5WebKit.so.5)
 ...
+
+[[images/old-system-appimage1.png]]

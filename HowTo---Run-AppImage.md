@@ -8,6 +8,8 @@ Basically:
 ### Example - using file manager
 [[images/arch-linux1.png]]
 
+[[ubuntu-appimage1.png]]
+
 ### Example - chmod
 [[images/app-image1.png]]
 
