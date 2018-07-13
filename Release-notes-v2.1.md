@@ -8,3 +8,5 @@
 * Relevance search is very simple and experimental (but anyway may work quite satisfactory)
 * Themeing support works, but currently is rudimentary. Icons are sub optimal in dark mode.
 * Logging and statusbar updates improved, but not yet satisfactory.
+* Translation files are not yet updated (so some messages may show in english only)
+* The HTML Simplify function is experimental - may work on some use cases and not for others
