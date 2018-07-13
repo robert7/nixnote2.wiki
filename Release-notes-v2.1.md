@@ -13,3 +13,4 @@
 * Translation files are not yet updated (so some messages may show in english only)
 * The HTML Simplify function is experimental - may work on some use cases and not for others - currently discards images - use only where appropriate
 * Encrypted notes are currently not supported
+* v2.1.0-aplha10: medias in notes don't work except for images
