@@ -10,3 +10,4 @@
 * Logging and statusbar updates improved, but not yet satisfactory.
 * Translation files are not yet updated (so some messages may show in english only)
 * The HTML Simplify function is experimental - may work on some use cases and not for others
+* Encrypted notes currently not supported
