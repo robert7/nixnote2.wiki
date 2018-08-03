@@ -1,3 +1,4 @@
+* If you have some problem or question you can [[create issue|HowTo - create issue]]
 * [[HowTo - Run AppImage]]
 * [[HowTo - Run AppImage without FUSE]]
    * May also apply to Arch Linux (example with one specific configuration; may not apply to different setups)
