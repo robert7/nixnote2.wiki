@@ -9,6 +9,7 @@
 * Logging and statusbar updates improved, but not yet satisfactory.
 * Translation files are not yet updated (so some messages may show in english only)
 * Encrypted notes are currently not supported
+* For some reason new notes often fall into "Conflict" notebook and can't be synced. But there is easy workaround, simply drag the note back to original notebook and it will sync. This will be fixed in beta-2. 
 
 ***
 
