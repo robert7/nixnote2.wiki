@@ -1,6 +1,7 @@
 Welcome to the NixNote21 project pages.. Unfortunately the upstream project is currently unmaintained. I fixed some bugs and added some new features.. So here is updated version:
 
 * [[Release notes v2.1]]
+* [[New features in v2.1]]
 * [[Migration v2.0 to v2.1]]
 * [[FAQ / HowTo|FAQ]]
 * If you have some problem or question you can [[create issue|HowTo - create issue]]
