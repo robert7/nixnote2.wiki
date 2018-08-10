@@ -5,7 +5,6 @@
 
 ### Know limitations/bugs (2.1-beta1)
 * Currently there is only one fixed sorting: by relevance and last update date - later more ordering options will be added
-* Themeing support works, but currently is rudimentary. Icons are sub optimal in dark mode.
 * Logging and statusbar updates improved, but not yet satisfactory.
 * Translation files are not yet updated (so some messages may show in english only)
 * Encrypted notes are currently not supported
