@@ -7,5 +7,7 @@
    * Applies if you get startup messages like "lib...: version `GLIBCXX_...' not found (required by ...)"
 * [[HowTo - Change logging level]]
 * [[HowTo - Check contents of log file]]
+* [[HowTo - Add log file to the github issue]]
+
 
    
