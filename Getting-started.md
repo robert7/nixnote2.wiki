@@ -30,6 +30,13 @@ You can check count of downloaded notes in the left column. And occasionally the
 
 [[images/getting-started-05.png]]
 
+As the initial sync is very important to be run in full. You may want to check all worked correctly, by comparing count of notes in NixNote and e.g. [Evernote web client](https://www.evernote.com/Login.action).
+
+[[images/getting-started-17.png]]
+
+[[images/getting-started-18.png]]
+
+
 ## Initial customization
 As many people prefer different ways to use the app. There are some customizations possible to adjust the default setting to your needs. You can start by adjusting the displayed columns. Per default only "Title" is displayed, but there are lot of other columns you want to display.
 
