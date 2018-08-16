@@ -91,6 +91,8 @@ in the title. Additionally note where at least one search word was found in titl
 
 [[images/getting-started-15.png]]
 
+More details in: [[Results sorted by relevance to search query]].
+
 ## Themeing / dark setup
 Rudimentary theme setup is possible (see menu Edit/Theme). E.g. running in dark colors is possible, but unfortunately this currently doesn't work with the AppImage packaging - [more info in this thread](https://github.com/AppImage/AppImages/issues/88). Currently if you crave for dark colors, you would need to compile binaries yourself (or contribute some fix :) ) and you also need to put your whole system in dark colors. E.g. by using ["Arc-dark" Theme](https://github.com/horst3180/arc-theme).
 
