@@ -5,5 +5,7 @@
    * May also apply to use on some older systems
 * [[HowTo - Run AppImage on unsupported systems]]
    * Applies if you get startup messages like "lib...: version `GLIBCXX_...' not found (required by ...)"
+* [[HowTo - Change logging level]]
+* [[HowTo - Check contents of log file]]
 
    
