@@ -1,0 +1,20 @@
+If you want to analyse some problematic behavior, you may want to examine contents of the log file.
+
+First find out where the log file is on your file system by opening menu "Help/Message Log Info". If you are into command line, open terminal, navigate to the file and use e.g. [less](https://en.wikipedia.org/wiki/Less_(Unix)) to open it.
+
+[[images/log-file-01.png]]
+
+[[images/log-file-02.png]]
+
+Or you may want to some gui tool - e.g. [glogg](https://glogg.bonnefon.org/).
+
+[[images/log-file-03.png]]
+
+You may open the log file from your file browser:
+
+[[images/log-file-04.png]]
+
+Note that if log levels is at least DEBUG, then there are additional details in the "files" subdirectory. Those may contain full note contents.
+
+
+
