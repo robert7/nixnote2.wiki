@@ -16,5 +16,7 @@ You may open the log file from your file browser:
 
 Note that if log levels is at least DEBUG, then there are additional details in the "files" subdirectory. Those may contain full note contents.
 
+If you want to [[add log file to github issue|HowTo - create-issue]] - proceed [[here|HowTo - Add-log-file-to-the-github-issue]].
+
 
 
