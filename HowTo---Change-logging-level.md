@@ -11,3 +11,5 @@ To change default log level add command line argument "logLevel":
 `./NixNote2.AppImage --logLevel=1`
 
 [[images/log-file-10.png]]
+
+If you want to [[add log file to github issue|HowTo - create-issue]] - proceed [[here|HowTo - Add-log-file-to-the-github-issue]].
