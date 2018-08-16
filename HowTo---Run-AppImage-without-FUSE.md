@@ -9,6 +9,8 @@ Here short intro how you can run AppImage if you don't have FUSE installed (and 
 
 [[images/arch-linux2.png]]
 
+./NixNote2.AppImage --appimage-extract
+
 [[images/arch-linux3.png]]
 
 [[images/arch-linux4.png]]
