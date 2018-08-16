@@ -12,4 +12,4 @@ To change default log level add command line argument "logLevel":
 
 [[images/log-file-10.png]]
 
-If you want to [[add log file to github issue|HowTo - create-issue]] - proceed [[here|HowTo - Add-log-file-to-the-github-issue]].
+If you want to add log file to [[github issue|HowTo - create-issue]] - proceed to: [[add log file|HowTo - Add-log-file-to-the-github-issue]].
