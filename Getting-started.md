@@ -54,7 +54,7 @@ Most of the buttons show usage hints and keyboard shortcuts.
 
 [[images/getting-started-09.png]]
 
-Fusther the appearance can be adjusted using the View menu.
+Further the appearance can be adjusted using the View menu.
 I prefer concise display with "Narrow Note List" and only one column (Title) and I also mostly switch of the left sidebar.
 
 [[images/getting-started-10.png]]
@@ -67,6 +67,10 @@ Further adjustments can be done in menu Edit/Preferences.
 E.g. you can change UI font and also adjust note default font e.g. if you have high resolution monitor.
 
 [[images/getting-started-12.png]]
+
+Note that changing default note font will only work for notes, where the font is not set in the note html itself. If you have such notes and want to reset the formatting, you may try: [[Simplify formatting]].
+
+[[images/simplify-formatting-01.png]]
 
 First thing you can adjust in Appearance is "system tray behavior" - I suggest this setting:
 
