@@ -1,3 +1,5 @@
 * [[Results sorted by relevance to search query]]
 * [[Simplify formatting]]
 * [[Search without diacritics]]
+* [[AppImage packaging]]
+* [[HTML cleanup]]
