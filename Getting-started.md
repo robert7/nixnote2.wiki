@@ -2,8 +2,8 @@ Short overview of what this project is about and some tips about initial configu
 Thin Intro is mainly meant for new users, but also existing users may find something interesting, as not all configuration options are obvious on first look.
 
 ## Login and initial sync
-Start with downloading the application. After downloading the AppImage, change the executable flag and simply run it. More info in: [[HowTo - Run AppImage]].
-Later you can move the downloaded file to some more appropriate location like $HOME/bin.
+Start with downloading the application AppImage file from: [Releases](https://github.com/robert7/nixnote2/releases). After downloading, change the executable flag on the AppImage and simply run it - just to try you can even run it directly from the Downloads folder. More info in: [[HowTo - Run AppImage]].
+Later you can move the downloaded file to some more appropriate location like $HOME/bin (and optionally rename it e.g. to "nixnote21").
 
 After first run, the app window will look like this:
 
