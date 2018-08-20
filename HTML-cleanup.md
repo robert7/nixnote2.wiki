@@ -1,1 +1,1 @@
-Internal HTML cleanup is improved and now uses internal [html tidy v.5.6](https://github.com/htacg/tidy-html5). Version 2.0 relied on tidy command installed on operating system level, which often was quite outdated (like 8 years old version for Ubuntu 16.04).
+Internal HTML cleanup is improved and now uses internal [html tidy v.5.6](http://www.html-tidy.org/). Version 2.0 relied on tidy command installed on operating system level, which often was quite outdated (like 8 years old version for Ubuntu 16.04).
