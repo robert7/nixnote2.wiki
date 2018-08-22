@@ -8,7 +8,7 @@ You can manually override this by using command line `--configDir`.
 
 Example: `nixnote21 --configDir=$HOME/.nixnote21` would instruct Nixnote to store both config and data  in `$HOME/.nixnote21`. So you can e.g. start NixNote from a thumbdrive.
 
-If you wwant e.g. sandbox the new version to be sure it completely separated from existing v2.0 - you could do: `cp -rf $HOME/.nixnote $HOME/.nixnote21` and then start `nixnote21 --configDir=$HOME/.nixnote21`.
+If you want e.g. sandbox the new version to be sure it completely separated from existing v2.0 - you could do: `cp -rf $HOME/.nixnote $HOME/.nixnote21` and then start `nixnote21 --configDir=$HOME/.nixnote21`.
 
 Another variant: let say you want encrypted data storage.
 Mount encrypted volume e.g. with truecrypt to `/media/truecrypt1`, then `nixnote21 --configDir=/media/truecrypt1/nixnote21`.
