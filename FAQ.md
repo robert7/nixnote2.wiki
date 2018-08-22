@@ -8,6 +8,8 @@
 * [[HowTo - Change logging level]]
 * [[HowTo - Check contents of log file]]
 * [[HowTo - Add log file to the github issue]]
+* [[HowTo - Run NixNote from user specified directory|Relocation of config and data directory]]
+  * E.g. run from thumb drive
 
 
    
