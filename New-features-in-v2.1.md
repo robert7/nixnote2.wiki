@@ -3,3 +3,4 @@
 * [[Search without diacritics]]
 * [[AppImage packaging]]
 * [[HTML cleanup]]
+* [[Relocation of config and data directory]] 
