@@ -7,3 +7,4 @@ Please just before creating a new issue, search to see if someone has raised the
 * highlight any default filters (triple-click) and delete them
 * type in some part of your error message and Enter to search
 * If you've searched, and no-one else has raised this issue yet, then please create a New Issue
+* In case reproduction isn't simple. also please [[add content of log file|HowTo - Add log file to the github issue]].
