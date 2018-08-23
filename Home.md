@@ -1,4 +1,4 @@
-Welcome to the NixNote v2.1 project page - NixNote is Evernote client for your favorit *nix system (in case your favorite is linux..)
+Welcome to the NixNote v2.1 project page - NixNote is Evernote client for your favorite *nix system (in case your favorite is linux..)
 
 * [[Getting started]]
 * [[Release notes v2.1]]
