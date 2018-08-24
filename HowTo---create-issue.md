@@ -1,4 +1,4 @@
-If you face some problem with the app, you can't solve yourself, you can create "Issue" either [in the upstream repository](https://github.com/baumgarr/nixnote2/issues) or [here in the fork](https://github.com/robert7/nixnote2/issues).
+If you face some problem with the app, you can't solve yourself, you can create "Issue" either [here in the fork](https://github.com/robert7/nixnote2/issues) (preferred) or [in the upstream repository](https://github.com/baumgarr/nixnote2/issues).
 
 Please just before creating a new issue, search to see if someone has raised the same issue already.
 
