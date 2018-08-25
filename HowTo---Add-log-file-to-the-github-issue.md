@@ -17,7 +17,8 @@ Then drag it to the issue text.
 [[images/log-file-10.png]]
 
 ```diff
-- - - WARNING: Make sure no private data is included, before posting to github. See below.. - - - 
+- WARNING: Make sure no private data is included, before posting to github! - 
+- See below.. -
 ```
 
 If you use [[DEBUG log level or higher|HowTo - Change-logging-level]], then subdirectory `files` **contains full text of notes. If note content is not relevant to the issue, just delete content of the "files" subdirectory**.
