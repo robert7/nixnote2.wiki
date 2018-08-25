@@ -1,6 +1,6 @@
 # Legacy documentation of - NixNote v. 2.0.2
 
-This page contains the [legacy documentation - User's Guide and Technical Overview](User's Guide and Technical Overview).*[]:
+This page contains the legacy documentation of NixNote v2.0.2. See **original source**: [User's Guide and Technical Overview](https://github.com/baumgarr/nixnote2/tree/master/help).
 
 Later it can be reformatted or updated, but so far we didn't:
 * Change [@baumgarr](https://github.com/baumgarr) 's narrative (historical narrative, first person narrative)
