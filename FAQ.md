@@ -1,5 +1,5 @@
 * If you have some problem or question you can [[create issue|HowTo - create issue]]
-* [[HowTo - Install/run AppImage binary|HowTo - Run AppImage]]
+* [[HowTo - Install/run AppImage binary/add desktop icon|HowTo - Run AppImage]]
 * [[HowTo - Run AppImage without FUSE]]
    * May also apply to Arch Linux (example with one specific configuration; may not apply to different setups)
    * May also apply to use on some older systems
