@@ -10,6 +10,7 @@
 * [[HowTo - Add log file to the github issue]]
 * [[HowTo - Run NixNote from user specified directory|Relocation of config and data directory]]
   * E.g. run from thumb drive
+* [[HowTo - Do a wild changes in you tag structure]]
 
 
    
