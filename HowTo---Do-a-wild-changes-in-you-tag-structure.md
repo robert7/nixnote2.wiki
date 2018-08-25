@@ -10,7 +10,7 @@
 * Use Evernote web client or better official [Evernote Windows client](https://evernote.com/download) (e.g. via [Virtualbox](https://www.virtualbox.org/wiki/Downloads))
 * Do sync all changes to cloud, verify its correct and final (e.g. with web client in case you did the tag cleaup in Windows client)
 * Sync the changes down to NixNote
-  * Note in case you change many notes, e.g. you reassign tags to 500 notes or more, you almost sure hit the "[rate limit](https://dev.evernote.com/doc/articles/rate_limits.php)" .. because the limit is per hour and you may need "few limit chunks" - the sync may take few hours
+  * Note in case you change many notes, e.g. you reassign tags to 500 notes or more, you almost sure hit the "[rate limit](https://dev.evernote.com/doc/articles/rate_limits.php)" .. because the limit is per hour and you may need "few limit chunks" - the sync may take few hours. Messages is like "**RateLimitExceeded**[19]: **API rate limit exceeded**. Application will continue to sync in XY minutes"
   * In case the sync doesn't work - you may delete [nixnote data directory](https://github.com/robert7/nixnote2/wiki/Relocation-of-config-and-data-directory) and do a [full initial sync](https://github.com/robert7/nixnote2/wiki/Getting-started#login-and-initial-sync)
 * And maybe a backup before, isn't that bad idea
 * And as it is quite lot of work, don't repeat it often :)
