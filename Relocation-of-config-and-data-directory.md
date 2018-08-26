@@ -4,10 +4,17 @@ To run NixNote from user specified directory: `nixnote21 --configDir=/any/direct
 ### Legacy
 Config and data directory in v2.0 was fixed to `$HOME/.nixnote`.
 
+### Data locations overview
+* if `$HOME/.nixnote` directory does exist, this will be used to make migration from v2.0 easier (see bellow)
+* Otherwise system default paths of your linux distribution will be used (usually: `$HOME/.config/nixnote2` for config and `$HOME/.local/share/nixnote2` for data).
+* Overrides by `--configDir` option (and optionaly `--dataDir`) for more info see `nixnote21 --help`
+
+Check menu action `Help/Data and log location info` for currently active locations.
+
+[[images/application-files-info-01.png]]
+
 ### Migration
 To make migration easier and e.g. testing of v.2.0 together with v2.1 on the same data, if the v.2.1 detects that $HOME/.nixnote exists, it will be used. This will make v2.1 to pickup the "legacy" data and work with it correctly. The used data and config format is compatible in both ways. So you can start v2.1 on data from v2.0 and then switch back to v2.0. Just in this case **never run both versions at the same time** (there is a locking it place, this shouldn't make this possible, but but better don't event try :) )
-
-In case `$HOME/.nixnote` doesn't exist, v2.1 will create config in `$HOME/.config/nixnote2` and data in `$HOME/.local/share/nixnote2`.
 
 ### Manual override
 You can manually override this by using command line `--configDir`.
