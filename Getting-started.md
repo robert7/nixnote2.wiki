@@ -1,5 +1,6 @@
+## Intro
 Short overview of what this project is about and some tips about initial configuration. 
-Thin Intro is mainly meant for new users, but also existing users may find something interesting, as not all configuration options are obvious on first look.
+This introduction is mainly meant for new users, but also existing users could find something interesting, as not all configuration options are obvious on first look.
 
 ## Login and initial sync
 Start with downloading the application AppImage file from: [Releases](https://github.com/robert7/nixnote2/releases). After downloading, change the executable flag on the AppImage and simply run it - just to try you can even run it directly from the Downloads folder. More info in: [[HowTo - install/run AppImage/create desktop icon|HowTo - Run AppImage]].
