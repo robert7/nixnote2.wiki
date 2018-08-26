@@ -45,6 +45,7 @@ Categories=Network
 Name[en_US]=NixNote21
 Comment[en_US.UTF-8]=NixNote21
 ```
+Download [nixnote21.png - icon file](https://github.com/robert7/nixnote2/blob/master/images/nixnote2.png) and save it in the same directory as you put the AppImage binary.
 
 [[images/app-image4.png]]
 
