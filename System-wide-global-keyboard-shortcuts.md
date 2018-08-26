@@ -1,0 +1,3 @@
+Here is a tutorial how you can set [global keyboard shortcuts to e.g. display NixNote or create a new note](https://nixnotes-21.blogspot.com/2018/08/nixnote-global-keyboard-shortcuts.html) in Ubuntu 18.04 (for other flavors of window managers, the steps may be a bit different, but it should work anyway).
+
+This basically worked in v.2.0 but I did minor fixes in "`--show`" option, which prevented it from correct working in some specific circumstances - like if the NixNote was already open but only e.g. hidden by other window.
