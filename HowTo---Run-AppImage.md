@@ -32,8 +32,9 @@ Command line: `mv NixNote-2.1.0-x86_64.AppImage $HOME/bin/nixnote21`
 ## Desktop icon
 Optional step: create desktop icon. Note following part is for Ubuntu, but should be similar for other linux distributions (there should be plenty howto's online..).
 
-Create/open file $HOME/Desktop/NixNote2.desktop in your text editor (e.g. gedit)
-Suggested content (change `/opt/bin/`to the real path where you did put the binary):
+Create/open file $HOME/Desktop/NixNote2.desktop in your text editor (e.g. [gedit](https://wiki.gnome.org/Apps/Gedit)).
+Suggested content: 
+
 ```[Desktop Entry]
 Name=NixNote v2.1
 Comment=NixNote v2.1
@@ -45,7 +46,8 @@ Categories=Network
 Name[en_US]=NixNote21
 Comment[en_US.UTF-8]=NixNote21
 ```
-Download [nixnote21.png - icon file](https://github.com/robert7/nixnote2/blob/master/images/nixnote2.png) and save it in the same directory as you put the AppImage binary.
+* Download [nixnote21.png - icon file](https://github.com/robert7/nixnote2/blob/master/images/nixnote2.png) and save it in the same directory as you put the AppImage binary.
+* Change `/opt/bin/` in the example, to the real path where you did put the binary and icon
 
 [[images/app-image4.png]]
 
