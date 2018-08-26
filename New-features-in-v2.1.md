@@ -4,3 +4,4 @@
 * [[AppImage packaging]]
 * [[HTML cleanup]]
 * [[Relocation of config and data directory]] 
+* [[System wide global keyboard shortcuts]]
