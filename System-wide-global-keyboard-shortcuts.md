@@ -1,3 +1,31 @@
-Here is a tutorial how you can set [global keyboard shortcuts to e.g. display NixNote or create a new note](https://nixnotes-21.blogspot.com/2018/08/nixnote-global-keyboard-shortcuts.html) in Ubuntu 18.04 (for other flavors of window managers, the steps may be a bit different, but it should work anyway).
+This basically worked in v.2.0 but I did minor fixes in "`--show`" option, which prevented it from correct working in some specific circumstances - like if the NixNote was already open but only e.g. hidden by other window
 
-This basically worked in v.2.0 but I did minor fixes in "`--show`" option, which prevented it from correct working in some specific circumstances - like if the NixNote was already open but only e.g. hidden by other window.
+Exact way how to do it depends on the window manager present in your linux distribution (but there should be plenty of howto's online for your flavor). Following tutorial is for Gnome desktop which is default in Ubuntu 18.04 Bionic.
+
+
+How to do it:
+* Open System Settings and find Keyboard or Keyboard/Shortcuts/Custom shortcuts (in Ubuntu 16.04 Unity window manager)
+* There should be "+" button somewhere - click on it
+* Add required action and select shortcut which is appropriate for you (e.g. in my case I used `Super+N` and `Control+Super+N`)
+* Available nixnote signal command (see `nixnote21 --help` for full list). Adapt binary path according where did you install nixnote.
+  * `/opt/bin/nixnote21 signalGui --show`
+  * `/opt/bin/nixnote21 signalGui --newNote`
+
+
+[[images/nixnote-global-keyboard-shortcuts-1]]
+
+[[images/nixnote-global-keyboard-shortcuts-2]]
+
+[[images/nixnote-global-keyboard-shortcuts-3]]
+
+
+
+
+
+
+
+
+
+
+
+
