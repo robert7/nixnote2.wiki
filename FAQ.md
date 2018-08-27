@@ -11,6 +11,7 @@
 * [[HowTo - Run NixNote from user specified directory|Relocation of config and data directory]]
   * E.g. run from thumb drive
 * [[HowTo - Do a wild changes in you tag structure]]
+* [[HowTo - Add system wide global keyboard shortcuts (e.g. show nixnote/add new note)|System wide global keyboard shortcuts]]
 
 
    
