@@ -12,11 +12,11 @@ How to do it:
   * `/opt/bin/nixnote21 signalGui --newNote`
 
 
-[[images/nixnote-global-keyboard-shortcuts-1]]
+[[images/nixnote-global-keyboard-shortcuts-1.png]]
 
-[[images/nixnote-global-keyboard-shortcuts-2]]
+[[images/nixnote-global-keyboard-shortcuts-2.png]]
 
-[[images/nixnote-global-keyboard-shortcuts-3]]
+[[images/nixnote-global-keyboard-shortcuts-3.png]]
 
 
 
