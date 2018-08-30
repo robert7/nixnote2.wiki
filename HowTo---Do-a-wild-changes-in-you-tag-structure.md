@@ -1,8 +1,7 @@
 ## Recommendations
 
 1. Don't do that
-2. **Honestly: really - forget it**
-3. If its really a "must have"...
+2. If its really a "must have"...
 
 ## Steps 
 * Don't do it in nixnote
