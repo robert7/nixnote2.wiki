@@ -95,7 +95,10 @@ in the title. Additionally note where at least one search word was found in titl
 More details in: [[Results sorted by relevance to search query]].
 
 ## Themeing / dark setup
-Rudimentary theme setup is possible (see menu Edit/Theme). E.g. running in dark colors is possible, but unfortunately this currently doesn't work with the AppImage packaging - [more info in this thread](https://github.com/AppImage/AppImages/issues/88). Currently if you crave for dark colors, you would need to compile binaries yourself (or contribute some fix :) ) and you also need to put your whole system in dark colors. E.g. by using ["Arc-dark" Theme](https://github.com/horst3180/arc-theme).
+Rudimentary theme setup is possible (see menu Edit/Theme) - e.g. "dark mode". 
+
+Currently this only works with the native packages (for Ubuntu: [install from PPA](https://github.com/robert7/nixnote2/wiki/HowTo---Run-AppImage)). At present it doesn't with the AppImage packaging - [more info in this thread](https://github.com/AppImage/AppImages/issues/88). 
+Also "dark colors" work only if you install and activate dark system theme - e.g. ["Arc-dark"](https://github.com/horst3180/arc-theme).
 
 [[images/getting-started-16.png]]
 
