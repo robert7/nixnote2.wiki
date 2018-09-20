@@ -1,4 +1,5 @@
 ## TL;DR
+* For Ubuntu users its recommended to install from [[NixNote PPA]] (but of course the AppImage will also work)
 * [Download AppImage file](https://github.com/robert7/nixnote2/releases) - e.g. NixNote-2.1.0-alfa10-x86_64.AppImage
 * Mark as executable
   * e.g. in file manager  
@@ -6,7 +7,7 @@
 * See intro on [appimage.org](https://appimage.org/) - https://youtu.be/nzZ6Ikc7juw
 * Optional: rename & move to some directory on your [$PATH](https://stackoverflow.com/questions/14637979/how-to-permanently-set-path-on-linux-unix)
 * Optional: create desktop icon
-* As **alternative to AppImage version** Ubuntu users can install from [PPA](https://launchpad.net/~robert7/+archive/ubuntu/nixnote21) using `sudo add-apt-repository ppa:robert7/nixnote21 -y -u && sudo apt install nixnote21 -y`. For the PPA version the desktop icon should work out of the box and also it will be automatically updated (as its usual for other Ubuntu packages).
+
 
 ## Mark as executable
 ### Example - using file manager
