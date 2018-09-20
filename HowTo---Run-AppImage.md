@@ -7,6 +7,7 @@
 * See intro on [appimage.org](https://appimage.org/) - https://youtu.be/nzZ6Ikc7juw
 * Optional: rename & move to some directory on your [$PATH](https://stackoverflow.com/questions/14637979/how-to-permanently-set-path-on-linux-unix)
 * Optional: create desktop icon
+* In case you want to "uninstall" ... just delete the downloaded "AppImage" file
 
 
 ## Mark as executable
