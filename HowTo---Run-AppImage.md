@@ -28,7 +28,7 @@ Simple as: `./NixNote-2.1.0-x86_64.AppImage` (or just double click on it in file
 ## Rename & move
 Optional step: move somewhere you like it. You may remove the "AppImage" extension or let it there - its up to you. Has no influence on the app.
 
-Command line: `mv NixNote-2.1.0-x86_64.AppImage $HOME/bin/nixnote21`
+Command line: `mv NixNote-2.1.0-x86_64.AppImage $HOME/bin/nixnote2`
 
 [[images/app-image3.png]]
 
@@ -41,15 +41,15 @@ Suggested content:
 ```[Desktop Entry]
 Name=NixNote v2.1
 Comment=NixNote v2.1
-Exec=/opt/bin/nixnote21
-Icon=/opt/bin/nixnote21.png
+Exec=/opt/bin/nixnote2
+Icon=/opt/bin/nixnote2.png
 Terminal=false
 Type=Application
 Categories=Network
-Name[en_US]=NixNote21
-Comment[en_US.UTF-8]=NixNote21
+Name[en_US]=NixNote2
+Comment[en_US.UTF-8]=NixNote2
 ```
-* Download [nixnote21.png - icon file](https://github.com/robert7/nixnote2/blob/master/images/nixnote2.png) and save it in the same directory as you put the AppImage binary.
+* Download [nixnote2.png - icon file](https://github.com/robert7/nixnote2/blob/master/images/nixnote2.png) and save it in the same directory as you put the AppImage binary.
 * Change `/opt/bin/` in the example, to the real path where you did put the binary and icon
 
 [[images/app-image4.png]]

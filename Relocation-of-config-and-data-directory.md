@@ -1,5 +1,5 @@
 ### TL;DR
-To run NixNote from user specified directory: `nixnote21 --configDir=/any/directory/you-want` 
+To run NixNote from user specified directory: `nixnote2 --configDir=/any/directory/you-want`
 
 ### Legacy
 Config and data directory in v2.0 was fixed to `$HOME/.nixnote`.
@@ -7,7 +7,7 @@ Config and data directory in v2.0 was fixed to `$HOME/.nixnote`.
 ### Data locations overview
 * if `$HOME/.nixnote` directory does exist, this will be used to make migration from v2.0 easier (see bellow)
 * Otherwise system default paths of your linux distribution will be used (usually: `$HOME/.config/nixnote2` for config and `$HOME/.local/share/nixnote2` for data).
-* Overrides by `--configDir` option (and optionaly `--dataDir`) for more info see `nixnote21 --help`
+* Overrides by `--configDir` option (and optionaly `--dataDir`) for more info see `nixnote2 --help`
 
 Check menu action `Help/Data and log location info` for currently active locations.
 
@@ -19,14 +19,14 @@ To make migration easier and e.g. testing of v.2.0 together with v2.1 on the sam
 ### Manual override
 You can manually override this by using command line `--configDir`.
 
-Example: `nixnote21 --configDir=$HOME/.nixnote21` would instruct Nixnote to store both config and data  in `$HOME/.nixnote21`. So you can e.g. start NixNote from a thumbdrive.
+Example: `nixnote2 --configDir=$HOME/.nixnote2` would instruct Nixnote to store both config and data  in `$HOME/.nixnote2`. So you can e.g. start NixNote from a thumbdrive.
 
 ### Sandboxing
-If you want e.g. sandbox the new version to be sure it completely separated from existing v2.0 - you could do: `cp -rf $HOME/.nixnote $HOME/.nixnote21` and then start `nixnote21 --configDir=$HOME/.nixnote21`.
+If you want e.g. sandbox the new version to be sure it completely separated from existing v2.0 - you could do: `cp -rf $HOME/.nixnote $HOME/.nixnote2` and then start `nixnote2 --configDir=$HOME/.nixnote2`.
 
 ### Encrypted data directory
 Another variant: let say you want encrypted data storage.
-Mount encrypted volume e.g. with truecrypt to `/media/truecrypt1`, then `nixnote21 --configDir=/media/truecrypt1/nixnote21`.
+Mount encrypted volume e.g. with truecrypt to `/media/truecrypt1`, then `nixnote2 --configDir=/media/truecrypt1/nixnote2`.
 
 Note: there is additional option `--dataDir` so you can override "config dir" with one value and "data dir" with another, but in most cases this would be overkill. If `--configDir` is used and `--dataDir` is not used then `dataDir` will default to `configDir`.
 

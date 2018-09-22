@@ -7,9 +7,9 @@ How to do it:
 * Open System Settings and find Keyboard or Keyboard/Shortcuts/Custom shortcuts (in Ubuntu 16.04 Unity window manager)
 * There should be "+" button somewhere - click on it
 * Add required action and select shortcut which is appropriate for you (e.g. in my case I used `Super+N` and `Control+Super+N`)
-* Available nixnote signal command (see `nixnote21 --help` for full list). Adapt binary path according where did you install nixnote.
-  * `/opt/bin/nixnote21 signalGui --show`
-  * `/opt/bin/nixnote21 signalGui --newNote`
+* Available nixnote signal command (see `nixnote2 --help` for full list). Adapt binary path according where did you install nixnote.
+  * `/opt/bin/nixnote2 signalGui --show`
+  * `/opt/bin/nixnote2 signalGui --newNote`
 
 
 [[images/nixnote-global-keyboard-shortcuts-1.png]]

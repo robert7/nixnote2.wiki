@@ -4,7 +4,7 @@ This introduction is mainly meant for new users, but also existing users could f
 
 ## Login and initial sync
 Start with downloading the application AppImage file from: [Releases](https://github.com/robert7/nixnote2/releases). After downloading, change the executable flag on the AppImage and simply run it - just to try you can even run it directly from the Downloads folder. More info in: [[HowTo - install/run AppImage/create desktop icon|HowTo - Run AppImage]].
-Later you can move the downloaded file to some more appropriate location like $HOME/bin (and optionally rename it e.g. to "nixnote21").
+Later you can move the downloaded file to some more appropriate location like $HOME/bin (and optionally rename it e.g. to "nixnote2").
 
 After first run, the app window will look like this:
 
