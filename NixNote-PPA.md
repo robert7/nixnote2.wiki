@@ -14,13 +14,11 @@ For more details (history/etc) see [issue #6](https://github.com/robert7/nixnote
 
 ## PPA url change 2018.09
 Unfortunately in the process of creating the PPA, I make a mistake and needed to change the PPA url... twice..
-If you happen to install from one of the deprecated PPAs - execute following to commands to update to the new one.
+If you happen to install from one of the deprecated PPAs - execute following to commands to update to the new one. Note that the switch will change binary and package name from `nixnote21` to original `nixnote2`.
 
 ```
 sudo add-apt-repository --remove ppa:robert7/nixnote21 -y
 sudo add-apt-repository --remove ppa:nixnote/nixnote21 -y
 sudo apt remove nixnote21 -y 
-
-sudo add-apt-repository ppa:nixnote/nixnote2-stable -y -u && \
-  sudo apt install nixnote2 -y
 ```
+Afterwards install from new PPA (see top of this page).
