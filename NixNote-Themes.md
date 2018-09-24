@@ -7,3 +7,6 @@ Also "dark colors" work only if you install and activate dark system theme - e.g
 Note: for Ubuntu 18.04 you may need to configure Qt5 to use Gtk+ style - see [Get Qt5 Apps To Use Native Gtk+ Style In Ubuntu 18.04](https://www.linuxuprising.com/2018/05/get-qt5-apps-to-use-native-gtk-style-in.html).
 
 [[images/getting-started-16.png]]
+
+See also:
+* [Issue #21](https://github.com/robert7/nixnote2/issues/21)
