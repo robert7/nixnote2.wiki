@@ -1,11 +1,10 @@
 ## Recommendations
 
-1. Don't do that
-2. If its really a "must have"...
+1. if possible ... avoid :)
 
 ## Steps 
-* Don't do it in nixnote
 * Do plan it a bit ahead, group required changes and do it e.g. one time in X months
+* Don't do it in nixnote
 * Use Evernote web client or better official [Evernote Windows client](https://evernote.com/download) (e.g. via [Virtualbox](https://www.virtualbox.org/wiki/Downloads))
 * Do sync all changes to cloud, verify its correct and final (e.g. with web client in case you did the tag cleaup in Windows client)
 * Sync the changes down to NixNote
