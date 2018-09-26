@@ -1,6 +1,6 @@
 ## Recommendations
 
-1. if possible ... avoid :)
+* If possible ... avoid :)
 
 ## Steps 
 * Do plan it a bit ahead, group required changes and do it e.g. one time in X months
