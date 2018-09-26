@@ -22,3 +22,17 @@ sudo add-apt-repository --remove ppa:nixnote/nixnote21 -y
 sudo apt remove nixnote21 -y 
 ```
 Afterwards install from new PPA (see top of this page).
+
+## Manual package upgrade
+As you install the `nixnote2` package from the PPA, it will upgrade together with rest of Ubuntu packages. But in case you want to get the upgrade immediately, you can upgrade the package manually. 
+
+Check if there is newer package version available:
+```
+sudo apt update && apt list --upgradable |grep nixnote                                                                           
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+nixnote2/bionic 2.1.0-beta4b~201809260114~ubuntu18.04.1 amd64 [upgradable from: 2.1.0-beta4a~201809231253~ubuntu18.04.1]
+```
+..there is one..
+
+Upgrade using: `sudo apt install nixnote2 -y`
