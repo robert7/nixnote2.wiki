@@ -10,7 +10,7 @@
 * [[HowTo - Add log file to the github issue]]
 * [[HowTo - Run NixNote from user specified directory|Relocation of config and data directory]]
   * E.g. run from thumb drive
-* [[HowTo - Do a wild changes in you tag structure]]
+* [[HowTo - Do changes in tag structure]]
 * [[HowTo - Add system wide global keyboard shortcuts (e.g. show nixnote/add new note)|System wide global keyboard shortcuts]]
 * [[HowTo - Check used application version]]
 
