@@ -8,8 +8,8 @@ How to do it:
 * There should be "+" button somewhere - click on it
 * Add required action and select shortcut which is appropriate for you (e.g. in my case I used `Super+N` and `Control+Super+N`)
 * Available nixnote signal command (see `nixnote2 --help` for full list). Adapt binary path according where did you install nixnote.
-  * `/opt/bin/nixnote2 signalGui --show`
-  * `/opt/bin/nixnote2 signalGui --newNote`
+  * `/usr/bin/nixnote2 signalGui --show`
+  * `/usr/bin/nixnote2 signalGui --newNote`
 
 
 [[images/nixnote-global-keyboard-shortcuts-1.png]]
