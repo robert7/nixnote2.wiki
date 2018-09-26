@@ -7,4 +7,4 @@
 * Project is still in "**beta version**", but all basic functions already seem to be quite stable (like sync with Evernote, adding/editing notes/search ... all what you would need for daily use).
 * [[Theme-ing|NixNote Themes]] (e.g. "dark mode") doesn't work with the [AppImage packaging](https://github.com/robert7/nixnote2/wiki/HowTo---Run-AppImage), but the do work if you install the native package (for Ubuntu use [PPA](https://github.com/robert7/nixnote2/wiki/NixNote-PPA))
 * Encrypted notes are currently not supported - [but you can encrypt everything](https://github.com/robert7/nixnote2/wiki/Relocation-of-config-and-data-directory#encrypted-data-directory)
-* Changes in the tag structure are not fully reliable, but there is workaround (I'm quite sure this also applies to v2.0) - see [[how to do changes in your tag structure|HowTo - Do a wild changes in you tag structure]] for more info and discussion
+* Changes in the tag structure are not fully reliable, but there is workaround (I'm quite sure this also applies to v2.0) - see [[how to do changes in your tag structure|HowTo - Do changes in tag structure]] for more info and discussion
