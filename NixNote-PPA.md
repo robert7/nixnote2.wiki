@@ -62,6 +62,6 @@ The following packages have unmet dependencies:
 E: Unable to correct problems, you have held broken packages.
 ```
 
-To fix:
+To fix "enable the open source universe" :) and then repeat the install command from top of this page:
 
 [[images/ubuntu-software-update-01.png]]
