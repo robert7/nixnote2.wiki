@@ -52,3 +52,5 @@ v2.1.0-beta3
 
 ### Untagged unstable releases
 Because builds are published also between the "releases" - see continuous/continuous-develop builds - in order to make reporting bug easier after each change there is additional alphabetical suffix and the version number then looks which belongs somewhere between tags "v2.1.0-beta3" and "v2.1.0-beta4" would be like "2.1.0-beta4c".
+
+See also: [[HowTo - Check used application version]]
