@@ -19,11 +19,34 @@ After stabilization period/bug fixing code from "develop" branch gets merged int
 Normally after few hours Launchpad pickups the changes and the Ubuntu [NixNote PPA](https://github.com/robert7/nixnote2/wiki/NixNote-PPA) is updated. Latest version from PPA and latest "continuous" build should be ~equivalent.
 
 ## Tags
-After some milestone is reached, tip of the "master" branch gets additional marker called "tag". Version numbering follows "[Semantic Versioning](https://semver.org/)". To follow the naming convention from the [upstream](https://github.com/baumgarr/nixnote2) there is additional prefix "v".
+After some milestone is reached, tip of the "master" branch gets additional marker called "tag". Version numbering follows "[Semantic Versioning](https://semver.org/)". To follow the naming convention from the [upstream](https://github.com/baumgarr/nixnote2) in the created "git tags" there is additional prefix "v". 
 
 ### Stable release tags
 Tag example: "v2.1.0"
 
+According to semantic versioning - stable release numbers never contains hyphen.
+
+Example of finding latest release:
+
+```
+$ git tag --list | grep '^v' | grep -Ev 'alpha|beta' | tail -n1
+v2.0.2
+```
+
 ### Unstable release tags
 Unstable releases have additional "suffix" after hyphen. 
 Tag example: "v2.1.0-beta4"
+
+According to semantic versioning - unstable release numbers always contains hyphen.
+
+Additionaly the type of the release can be identified by containing the word "alpha" or "beta".
+
+Example of finding latest non-alpha release:
+
+```
+$ git tag --list | grep '^v' | grep -v alpha | tail -n1
+v2.1.0-beta3
+```
+
+### Untagged unstable releases
+Because builds are published also between the "releases" - see continuous/continuous-develop builds - in order to make reporting bug easier after each change there is additional alphabetical suffix and the version number then looks which belongs somewhere between tags "v2.1.0-beta3" and "v2.1.0-beta4" would be like "2.1.0-beta4c".
