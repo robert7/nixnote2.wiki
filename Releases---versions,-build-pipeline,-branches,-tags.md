@@ -18,7 +18,7 @@ So it is no problem to have debian native package installed and run the AppImage
 ## Stable releases
 After stabilization period/bug fixing code from `develop` branch gets merged into `master` branch. Merge triggers [Travis CI](https://travis-ci.com/robert7/nixnote2) build and stable version of the AppImage should be published as [releases/tag/continuous](https://github.com/robert7/nixnote2/releases/tag/continuous). Again it should happen in like 15 minutes after merge of the changes.
 
-<Then normally after few hours Launchpad pickups the changes and the Ubuntu [NixNote PPA](https://github.com/robert7/nixnote2/wiki/NixNote-PPA) is updated. Latest version from PPA and latest `continuous` build should be ~equivalent. After the PPA is updated, installed package on your Ubuntu system should automatically update (according how did you update settings). You can [force update](https://github.com/robert7/nixnote2/wiki/NixNote-PPA#manual-package-upgrade) if you want it immediately after it was published. 
+Then normally after few hours [Launchpad](https://launchpad.net/~nixnote) pickups the changes and the Ubuntu [NixNote PPA](https://github.com/robert7/nixnote2/wiki/NixNote-PPA) is updated. Latest version from PPA and latest `continuous` build should be ~equivalent. After the PPA is updated, installed package on your Ubuntu system should automatically update (according how did you update settings). You can [force update](https://github.com/robert7/nixnote2/wiki/NixNote-PPA#manual-package-upgrade) if you want it immediately after it was published. 
 
 ## Tags
 After some milestone is reached, tip of the "master" branch gets additional marker called "tag". Version numbering follows "[Semantic Versioning](https://semver.org/)". To follow the naming convention from the [upstream](https://github.com/baumgarr/nixnote2) in the created "git tags" there is additional prefix "v". 
@@ -41,7 +41,7 @@ Tag example: "v2.1.0-beta4"
 
 According to semantic versioning - unstable release numbers always contains hyphen.
 
-Additionaly the type of the release can be identified by containing the word "alpha" or "beta".
+Additionally the type of the release can be identified by containing the word "alpha" or "beta".
 
 Example of finding latest non-alpha release:
 
@@ -51,6 +51,8 @@ v2.1.0-beta3
 ```
 
 ### Untagged unstable releases
-Because builds are published also between the "releases" - see continuous/continuous-develop builds - in order to make reporting bug easier after each change there is additional alphabetical suffix and the version number then looks which belongs somewhere between tags "v2.1.0-beta3" and "v2.1.0-beta4" would be like "2.1.0-beta4c".
+Because builds are published also between the "releases" - see continuous/continuous-develop builds, in order to make reporting bug easier, after each change there is additional alphabetical suffix. The version number then looks like "2.1.0-beta4c". 
+
+"2.1.0-beta4c" is then a version somewhere between tags "v2.1.0-beta3" and "v2.1.0-beta4".
 
 See also: [[HowTo - Check used application version]]
