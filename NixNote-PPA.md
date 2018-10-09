@@ -1,10 +1,5 @@
 ## Install from PPA
-As alternative to [[AppImage version|HowTo - Run AppImage]] Ubuntu users can install native packages from NixNote PPA (https://launchpad.net/~nixnote) using:
-
-```
-sudo add-apt-repository ppa:nixnote/nixnote2-stable -y -u && \
-  sudo apt install nixnote2 -y
-```
+As alternative to [[AppImage version|HowTo - Run AppImage]] Ubuntu users can install native packages from NixNote PPA (https://launchpad.net/~nixnote) see [main project README/Packages/Ubuntu](https://github.com/robert7/nixnote2#ubuntu).
 
 For the PPA version the desktop icon should work out of the box and also it will be automatically updated (as its usual for other Ubuntu packages).
 
@@ -43,8 +38,8 @@ Upgrade using: `sudo apt install nixnote2 -y`
 If you install fresh Ubuntu 18.04, per default "community open source software" repository
 may not be enabled and you may get following messages:
 ```
-sudo add-apt-repository ppa:nixnote/nixnote2-stable -y -u && \
->   sudo apt install nixnote2 -y
+$ sudo apt install nixnote2 -y
+
 Ign:1 cdrom://Ubuntu 18.04.1 LTS _Bionic Beaver_ - Release amd64 (20180725) bionic InRelease
 ...
 ...

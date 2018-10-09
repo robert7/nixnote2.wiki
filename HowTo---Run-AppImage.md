@@ -1,5 +1,5 @@
 ## TL;DR
-* For Ubuntu users its recommended to install from [[NixNote PPA]] (but of course the AppImage will also work)
+* For Ubuntu users its recommended to install from [NixNote PPA](https://github.com/robert7/nixnote2#ubuntu) (but of course the AppImage will also work)
 * [Download AppImage file](https://github.com/robert7/nixnote2/releases) - e.g. NixNote-2.1.0-alfa10-x86_64.AppImage
 * Mark as executable
   * e.g. in file manager  
