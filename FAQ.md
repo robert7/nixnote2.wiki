@@ -13,6 +13,7 @@
 * [[HowTo - Do changes in tag structure]]
 * [[HowTo - Add system wide global keyboard shortcuts (e.g. show nixnote/add new note)|System wide global keyboard shortcuts]]
 * [[HowTo - Check used application version]]
+* [[HowTo - Customize keyboard shortcuts]]
 
 
    
