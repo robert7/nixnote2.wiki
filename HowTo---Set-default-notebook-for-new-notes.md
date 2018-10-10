@@ -1,0 +1,1 @@
+See https://github.com/robert7/nixnote2/issues/39
