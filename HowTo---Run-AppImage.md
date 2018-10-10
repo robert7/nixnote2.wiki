@@ -1,13 +1,14 @@
 ## TL;DR
 * For Ubuntu users its recommended to install from [NixNote PPA](https://github.com/robert7/nixnote2#ubuntu) (but of course the AppImage will also work)
-* [Download AppImage file](https://github.com/robert7/nixnote2/releases) - e.g. NixNote-2.1.0-alfa10-x86_64.AppImage
+* [Download AppImage file](https://github.com/robert7/nixnote2/releases) - e.g. [stable build - NixNote2-x86_64.AppImage](https://github.com/robert7/nixnote2/releases/download/continuous/NixNote2-x86_64.AppImage)
 * Mark as executable
   * e.g. in file manager  
   * or from command line by executing `chmod a+x NixNote*.AppImage`
 * See intro on [appimage.org](https://appimage.org/) - https://youtu.be/nzZ6Ikc7juw
-* Optional: rename & move to some directory on your [$PATH](https://stackoverflow.com/questions/14637979/how-to-permanently-set-path-on-linux-unix)
-* Optional: create desktop icon
+* Optional: rename & move to some directory on your [$PATH](https://stackoverflow.com/questions/14637979/how-to-permanently-set-path-on-linux-unix) 
+* Optional: create desktop icon  ... or you can even put in in $HOME/Desktop
 * In case you want to "uninstall" ... just delete the downloaded "AppImage" file
+* in case it doesn't work read further bellow - or check [[FAQ]]
 
 
 ## Mark as executable
