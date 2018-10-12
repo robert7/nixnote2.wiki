@@ -1,5 +1,7 @@
 ## Install from PPA
-As alternative to [[AppImage version|HowTo - Run AppImage]] Ubuntu users can install native packages from NixNote PPA (https://launchpad.net/~nixnote) see [main project README/Packages/Ubuntu](https://github.com/robert7/nixnote2#ubuntu).
+As alternative to [[AppImage version|HowTo - Run AppImage]] Ubuntu users can install native packages from NixNote PPA (https://launchpad.net/~nixnote)
+
+=> see [main project README/Packages/Ubuntu](https://github.com/robert7/nixnote2#ubuntu).
 
 For the PPA version the desktop icon should work out of the box and also it will be automatically updated (as its usual for other Ubuntu packages).
 
