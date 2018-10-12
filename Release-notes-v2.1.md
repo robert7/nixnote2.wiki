@@ -1,5 +1,5 @@
 ### Basics
-* For the list of all changes see [CHANGELOG](/robert7/nixnote2/blob/master/docs/CHANGELOG.md)
+* For the list of all changes see [CHANGELOG](/robert7/nixnote2/blob/master/debian/changelog)
 * If you currently use v2.0, be sure to read [[migration info|Migration v2.0 to v2.1]]
 * Look in [[FAQ / HowTo|FAQ]] wiki section for info how to install/run AppImage [binaries](https://github.com/robert7/nixnote2/releases) and how to create desktop icon
 
