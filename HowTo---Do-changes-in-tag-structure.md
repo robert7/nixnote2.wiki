@@ -19,4 +19,4 @@ I simply try to put the words, I expect to use at the time of search, in the not
 
 See also:
 * [issue #10 - more info and discussion](https://github.com/robert7/nixnote2/issues/10).
-* [issue #42 - how to fix tags out of syn](https://github.com/robert7/nixnote2/issues/48)
+* [issue #42 - how to fix tags out of sync](https://github.com/robert7/nixnote2/issues/48)
