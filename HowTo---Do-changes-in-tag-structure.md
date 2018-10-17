@@ -17,4 +17,6 @@ Note: I think at the time you'll have many notes, spending too much time tagging
 
 I simply try to put the words, I expect to use at the time of search, in the note title. For my it works quite well. I do tag a bit to use tags as a hint for [relevance evaluation](https://github.com/robert7/nixnote2/wiki/New-features-in-v2.1).
 
-See: [issue #10 more info and discussion](https://github.com/robert7/nixnote2/issues/10).
+See also:
+* [issue #10 - more info and discussion](https://github.com/robert7/nixnote2/issues/10).
+* [issue #42 - how to fix tags out of syn](https://github.com/robert7/nixnote2/issues/48)
