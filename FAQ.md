@@ -10,6 +10,7 @@ If you have some problem or question not covered here, you can [[create issue|Ho
   * [[HowTo - Run NixNote from user specified directory|Relocation of config and data directory]]
     * E.g. run from thumb drive
   * [[NixNote PPA]] - Ubuntu native packages
+  * [[HowTo - Test latest application changes using development version]]
 * Troubleshooting
   * [[HowTo - Change logging level]]
   * [[HowTo - Check contents of log file]]
