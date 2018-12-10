@@ -20,6 +20,7 @@ If you have some problem or question not covered here, you can [[create issue|Ho
   * [[HowTo - Customize keyboard shortcuts]]
   * [[HowTo - Add system wide global keyboard shortcuts (e.g. show nixnote/add new note)|System wide global keyboard shortcuts]]
   * [[HowTo - Set default notebook for new notes]]
+  * [[HowTo - NixNote Themes / Dark setup|NixNote Themes]]
 * Etc
   * [[HowTo - Do changes in tag structure]]
 
