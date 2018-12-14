@@ -2,7 +2,7 @@ Exits are user written scripts that gain control at various points within the ex
 
 Exits are written in JavaScript and are configured through the Preferences dialog under the “Exits” tab.
 
-Examples: https://github.com/robert7/nixnote2/tree/master/resources/sample_exits
+Examples: https://github.com/robert7/nixnote2/tree/develop/resources/sample_exits
 
 Sample screenshoots about "markdown scripting example"
 
