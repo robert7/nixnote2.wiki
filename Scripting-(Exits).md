@@ -4,6 +4,14 @@ Exits are written in JavaScript and are configured through the Preferences dialo
 
 Examples: https://github.com/robert7/nixnote2/tree/master/resources/sample_exits
 
+Sample screenshoots about "markdown scripting example"
+
+[[images/exits-1.png]]
+
+[[images/exits-2.png]]
+
+[[images/exits-3.png]]
+
 
 Legacy documentation:
 * [Announcement mail](https://sourceforge.net/p/nevernote/mailman/message/35960951/)
