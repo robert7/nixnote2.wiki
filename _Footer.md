@@ -1,1 +1,1 @@
-[Wiki Index](https://github.com/robert7/nixnote2/wiki) ** [[FAQ]] ** [[Getting started]] ** [[New features in v2.1]]
+[Wiki Index](https://github.com/robert7/nixnote2/wiki) ** [[FAQ]] ** [[Getting started]] ** [[Features]]
