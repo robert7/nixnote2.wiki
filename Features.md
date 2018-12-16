@@ -7,3 +7,4 @@
 * [[System wide global keyboard shortcuts]]
 * [[Scripting (Exits)]]
 * [[Legacy documentation - User's Guide and Technical Overview|Legacy documentation]] - full documentation from the [upstream project](https://github.com/baumgarr/nixnote2) - some parts may be obsolete
+* [[LaTeX integration (math expressions)]]
