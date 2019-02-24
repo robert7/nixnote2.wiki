@@ -17,3 +17,11 @@ Try to use the AppImage version - download the [AppImage(https://github.com/robe
 If this would work and the native package doesn't, then this would indicate some problem with your local libraries (e.g. Qt).
 
 More info: [[HowTo - Run AppImage]].
+
+In very special case the AppImage which is by default build with Qt 5.5 crashes with "floating point exception" - see more info in [Issue 55](https://github.com/robert7/nixnote2/issues/55).
+Then try the experimental AppImage build with Qt 5.11 - there is one e.g. in [release 2.1.1](https://github.com/robert7/nixnote2/releases/tag/v2.1.2).
+
+## Etc
+If both did not work, then create new Issue and attach log file with DEBUG level.
+
+More info: [[HowTo - Add log file to the github issue]]
