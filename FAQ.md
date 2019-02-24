@@ -16,6 +16,7 @@ If you have some problem or question not covered here, you can [[create issue|Ho
   * [[HowTo - Check contents of log file]]
   * [[HowTo - Add log file to the github issue]]
   * [[HowTo - Check used application version]]
+  * [[HowTo - What to do if the app crashes]]
 * User interface
   * [[HowTo - Customize keyboard shortcuts]]
   * [[HowTo - Add system wide global keyboard shortcuts (e.g. show nixnote/add new note)|System wide global keyboard shortcuts]]
