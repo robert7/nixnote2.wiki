@@ -42,9 +42,9 @@ remove that default shortcut and assign it to your custom shortcut.  If
 you put the same shortcut twice or the same action twice with two
 different shortcuts, the last one will be the one used.
 
-In your shortcuts.txt you only need to put the shortcuts you want
+**In your shortcuts.txt you only need to put the shortcuts you want
 changed.  Any action not in that file will use the default shortcut (or
-will use the default of no shortcut).  It doesn't hurt to use the 
+will use the default of no shortcut).**  It doesn't hurt to use the 
 complete sample shortcut file, but I'd recommend only having the shortcuts
 you want changed in shortcuts.txt.  It will probably make it easier in the
 long run for you to support if I add other shortcuts later.
