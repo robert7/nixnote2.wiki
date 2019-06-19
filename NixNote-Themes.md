@@ -10,3 +10,4 @@ Note: for Ubuntu 18.04 you may need to configure Qt5 to use Gtk+ style - see [Ge
 
 See also:
 * [Issue #21](https://github.com/robert7/nixnote2/issues/21)
+* [Issue #109](https://github.com/robert7/nixnote2/issues/109)
