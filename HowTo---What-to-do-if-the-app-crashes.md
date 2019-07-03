@@ -19,7 +19,8 @@ This depends on the distribution used, e.g. Ubuntu
 * uninstall qt4/5
 * reinstall from repository
 
-### Try to use the AppImage version - download the [AppImage(https://github.com/robert7/nixnote2/releases/tag/continuous-develop) file, mark as executable and run. It can accept the same command line params as the native package.
+### Try to use the AppImage version
+Download the [AppImage](https://github.com/robert7/nixnote2/releases/tag/continuous-develop) file, mark as executable and run. It can accept the same command line params as the native package.
 If this would work and the native package doesn't, then this would indicate some problem with your local libraries (e.g. Qt).
 
 More info: [[HowTo - Run AppImage]].
