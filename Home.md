@@ -1,5 +1,6 @@
 Welcome to the NixNote v2.1 project page - NixNote is Evernote client for your favorite *nix system (in case your favorite is linux..)
 
+* [Install](https://github.com/robert7/nixnote2/blob/master/README.md)
 * [[Getting started]]
 * [[Features]]
 * [Binary packages](https://github.com/robert7/nixnote2#packages)
