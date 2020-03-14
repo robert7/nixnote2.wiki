@@ -3,7 +3,7 @@ Most often there a two sources:
 * some local library/dependency problem
 
 ## Corrupted config/data directory
-First thing I recommend is to start from scratch. From terminal enter `nixnote2 --logLevel=1 --configDir=/home/user/.nixnote-temp` (adjust the path to your need).
+**First thing I recommend is to start from scratch**. From terminal enter `nixnote2 --logLevel=1 --configDir=/home/user/.nixnote-temp` (adjust the path to your need).
 This will create new config and data directory in `/home/user/.nixnote-temp`. Then you will need to login and do the initial sync.
 
 If it will work, then you can delete old/existing directory in `/home/user/.nixnote` and move the temp directory under the old name (e.g. `mv /home/user/.nixnote-temp /home/user/.nixnote`).
