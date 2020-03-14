@@ -1,12 +1,11 @@
 Welcome to the NixNote v2.1 project page - NixNote is Evernote client for your favorite *nix system (in case your favorite is linux..)
 
-# Basics
+#
+* [[Getting started]]
 * [Install](https://github.com/robert7/nixnote2/blob/master/README.md)
-* [[HowTo - What to do if the app crashes]]
-     * May also apply for other kind of weird local only errors.
+* [[What to do if the app crashes|HowTo - What to do if the app crashes]] - may also apply for other kind of weird local only errors
 
 # 
-* [[Getting started]]
 * [[Features]]
 * [Binary packages](https://github.com/robert7/nixnote2#packages)
   * [[Releases - versions, build pipeline, branches, tags...|Releases - versions, build pipeline, branches, tags]]
